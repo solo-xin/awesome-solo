@@ -103,7 +103,7 @@ But a real place where builders connect, build, launch, and grow together.
 ## Links
 
 - Community: https://solo.xin
-- 
+
 ---
 
 ## Keywords
