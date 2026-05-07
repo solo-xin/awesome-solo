@@ -1,105 +1,96 @@
-SOLO Builders
+# SOLO Builders
 
-Build independently. Ship continuously. Grow together.
+> Build independently. Ship continuously. Grow together.
 
 SOLO Builders is a community and ecosystem for independent developers, solo founders, AI builders, and one-person companies.
 
-We focus on:
+---
 
-* Independent development
-* AI-native products
-* Solo business building
-* Real-world product execution
-* Sustainable one-person companies
-* Tools, workflows, automation, and growth
+## About
 
-Unlike traditional startup communities, SOLO Builders is more execution-oriented — sharing real products, real revenue, real lessons, and real building processes.
+SOLO Builders focuses on:
 
-⸻
+- Independent Development
+- AI-Native Products
+- Solo Business Building
+- One-Person Companies
+- Build in Public
+- Automation & AI Workflows
+- Sustainable Internet Businesses
 
-What is SOLO Builders?
+Unlike traditional startup communities, SOLO Builders is more execution-oriented.
 
-SOLO Builders is not just a forum.
+We care about:
 
-It is a builder-driven ecosystem centered around:
+- Real products
+- Real builders
+- Real launches
+- Real revenue
+- Real experiences
 
-* Product building
-* AI workflows
-* Indie hacking
-* Growth systems
-* Real launch experiences
-* Sustainable solo businesses
+---
 
-We believe the future belongs to creators who can:
+## Why SOLO Builders?
 
-* Build fast
-* Think independently
-* Use AI effectively
-* Operate globally
-* Ship continuously
+The internet is changing.
 
-⸻
+AI is lowering the barrier to building products.
 
-Who is this for?
+More developers are becoming:
 
-SOLO Builders is for:
+- Solo founders
+- Independent creators
+- AI builders
+- One-person companies
 
-* Independent developers
-* AI builders
-* Indie hackers
-* One-person companies
-* Designers who build
-* Developers shipping side projects
-* People exploring AI-native products
-* Anyone trying to build sustainable internet businesses independently
+SOLO Builders exists to support this new generation of builders.
 
-⸻
+---
 
-What can you find here?
+## What You Can Find Here
 
-Community
+### Community
 
-* Discussions
-* Product sharing
-* Build-in-public
-* AI workflows
-* Launch experiences
-* Growth experiments
+- Discussions
+- Product sharing
+- Build logs
+- AI workflows
+- Launch experiences
+- Growth experiments
 
-Resources
+### Resources
 
-* Indie product cases
-* Monetization ideas
-* AI tooling
-* Prompt engineering
-* SaaS workflows
-* Automation systems
+- Indie product cases
+- Monetization ideas
+- SaaS workflows
+- Prompt engineering
+- Automation systems
 
-Ecosystem
+### Ecosystem
 
-* SOLO Plans
-* Builder directories
-* Communities & groups
-* Product showcases
-* Future AI-native tools
+- SOLO Plans
+- Builder directories
+- Product showcases
+- Communities & groups
+- Future AI-native tools
 
-⸻
+---
 
-Philosophy
+## Philosophy
 
 We believe:
 
-* Small teams can build great products
-* AI dramatically lowers the cost of creation
-* Independent builders are becoming a new generation of internet companies
-* Consistency matters more than hype
-* Shipping matters more than talking
+- Small teams can build great products
+- Shipping matters more than talking
+- AI changes how products are built
+- Independent builders are becoming a new internet force
+- Consistency beats hype
 
-⸻
+---
 
-Vision
+## Vision
 
-To become the most builder-focused independent developer ecosystem in China.
+To become a builder-focused ecosystem for independent developers and AI builders.
 
 Not just content.
 
@@ -107,20 +98,20 @@ Not just traffic.
 
 But a real place where builders connect, build, launch, and grow together.
 
-⸻
+---
 
-Links
+## Links
 
-* Community: solo.xin￼
+- Community: https://solo.xin
+- 
+---
 
-⸻
+## Keywords
 
-Keywords
+Independent Developer · Solo Founder · Indie Hacker · AI Builder · One-Person Company · AI Native · Build in Public · SaaS · Automation
 
-Independent Developer · Solo Founder · Indie Hacker · AI Builder · One-Person Company · AI Native · Build in Public · Solo Business · SaaS · Automation · Creator Economy
+---
 
-⸻
-
-License
+## License
 
 MIT License © SOLO Builders
