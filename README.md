@@ -1,142 +1,126 @@
-# Awesome Solo
+SOLO Builders
 
-Curated resources for indie developers, AI builders and solo creators.
+Build independently. Ship continuously. Grow together.
 
-一个面向独立开发者、一人公司与 AI Builder 的资源整理项目。
+SOLO Builders is a community and ecosystem for independent developers, solo founders, AI builders, and one-person companies.
 
-这里会持续收录：
+We focus on:
 
-- AI Coding
-- 独立开发工具
-- SaaS
-- Build in Public
-- SEO 与增长
-- 独立游戏
-- AI Workflow
-- 社区与资源导航
+* Independent development
+* AI-native products
+* Solo business building
+* Real-world product execution
+* Sustainable one-person companies
+* Tools, workflows, automation, and growth
 
-相比“工具大全”，Awesome Solo 更关注：
+Unlike traditional startup communities, SOLO Builders is more execution-oriented — sharing real products, real revenue, real lessons, and real building processes.
 
-真实构建过程。
+⸻
 
-包括：
-- 项目从 0 到 1
-- 长期迭代
-- 产品验证
-- SEO 与增长
-- AI 对开发方式的改变
+What is SOLO Builders?
 
----
+SOLO Builders is not just a forum.
 
-# AI Coding
+It is a builder-driven ecosystem centered around:
 
-- Cursor
-- Claude Code
-- Continue
-- Codeium
-- Windsurf
+* Product building
+* AI workflows
+* Indie hacking
+* Growth systems
+* Real launch experiences
+* Sustainable solo businesses
 
----
+We believe the future belongs to creators who can:
 
-# AI Workflow
+* Build fast
+* Think independently
+* Use AI effectively
+* Operate globally
+* Ship continuously
 
-- n8n
-- Dify
-- Flowise
-- LangChain
-- AutoGen
+⸻
 
----
+Who is this for?
 
-# Frontend & Fullstack
+SOLO Builders is for:
 
-- Next.js
-- Nuxt
-- Tailwind CSS
-- Prisma
-- Supabase
+* Independent developers
+* AI builders
+* Indie hackers
+* One-person companies
+* Designers who build
+* Developers shipping side projects
+* People exploring AI-native products
+* Anyone trying to build sustainable internet businesses independently
 
----
+⸻
 
-# SEO & Growth
+What can you find here?
 
-- Google Search Console
-- Ahrefs
-- Cloudflare
-- Plausible Analytics
-- Umami
+Community
 
----
+* Discussions
+* Product sharing
+* Build-in-public
+* AI workflows
+* Launch experiences
+* Growth experiments
 
-# Build in Public
+Resources
 
-- Indie Hackers
-- Product Hunt
-- Hacker News
+* Indie product cases
+* Monetization ideas
+* AI tooling
+* Prompt engineering
+* SaaS workflows
+* Automation systems
 
----
+Ecosystem
 
-# Indie Games
+* SOLO Plans
+* Builder directories
+* Communities & groups
+* Product showcases
+* Future AI-native tools
 
-- Godot
-- Unity
-- itch.io
-- Steamworks
+⸻
 
----
+Philosophy
 
-# Communities
+We believe:
 
-- Solo 独立开发者社区
-- Indie Hackers
-- 电鸭社区
-- IndieNova
+* Small teams can build great products
+* AI dramatically lowers the cost of creation
+* Independent builders are becoming a new generation of internet companies
+* Consistency matters more than hype
+* Shipping matters more than talking
 
----
+⸻
 
-# Design
+Vision
 
-- Figma
-- Penpot
-- v0
-- Framer
+To become the most builder-focused independent developer ecosystem in China.
 
----
+Not just content.
 
-# Deployment
+Not just traffic.
 
-- Vercel
-- Cloudflare Pages
-- Tencent Cloud
-- Alibaba Cloud
+But a real place where builders connect, build, launch, and grow together.
 
----
+⸻
 
-# About Solo
+Links
 
-Solo 是一个专注于：
+* Community: solo.xin￼
 
-- 独立开发
-- AI 项目
-- 一人公司
-- 独立游戏
+⸻
 
-方向的开发者社区。
+Keywords
 
-Website:
-https://solo.xin
+Independent Developer · Solo Founder · Indie Hacker · AI Builder · One-Person Company · AI Native · Build in Public · Solo Business · SaaS · Automation · Creator Economy
 
----
+⸻
 
-# Contributing
+License
 
-欢迎提交：
-
-- AI 工具
-- 独立开发资源
-- 开源项目
-- SEO 工具
-- 独立游戏资源
-- Build in Public 项目
-
-一起完善 Awesome Solo。
+MIT License © SOLO Builders
